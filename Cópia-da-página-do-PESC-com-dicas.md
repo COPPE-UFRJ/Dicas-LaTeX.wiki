@@ -1,8 +1,9 @@
-<p> </p>
 <table style="border-color: black;">
 <tbody>
 <tr style="height: 45px;">
-<td style="height: 45px; text-align: center;" rowspan="2"><img src="images/image8.png" alt="" /></td>
+<td style="height: 45px; text-align: center;" rowspan="2"><img src="images/image8.png" alt="" />
+<img src="https://www.cos.ufrj.br/images/image8.png" alt="" />
+</td>
 <td style="height: 45px; text-align: center;"><strong>Esta página contém dicas que vão sendo dadas no grupo de WhatsApp LaTeXers no PESC.<br /><br /></strong><strong>Não deixe de participar!<br /></strong><strong><a href="https://chat.whatsapp.com/Kad1ZgFQh1RE8e9PAkcBQA">https://chat.whatsapp.com/Kad1ZgFQh1RE8e9PAkcBQA</a><br /></strong></td>
 </tr>
 <tr style="height: 15px;">
