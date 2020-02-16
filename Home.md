@@ -1,5 +1,5 @@
 # Bem vindo ao Wiki de Dicas-LaTeX do PESC
-
+* [Cópia da página do PESC com dicas](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/C%C3%B3pia-da-p%C3%A1gina-do-PESC-com-dicas)
 * [Como incluir uma imagem svg em seu texto](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Como-incluir-uma-imagem-svg-em-seu-texto)
 
 
