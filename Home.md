@@ -3,5 +3,6 @@
 * [Como incluir uma imagem svg em seu texto](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Como-incluir-uma-imagem-svg-em-seu-texto)
 * [Use o pacote hyperref](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Use-o-pacote-hyperref)
 * [Use o natbib](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Use-o-natbib)
+* use um ~ antes entre a palavra anterior e o \cite para garantir o espaço exato (via Leandro Euriques)
 
 
