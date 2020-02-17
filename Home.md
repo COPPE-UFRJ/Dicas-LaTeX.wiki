@@ -3,6 +3,8 @@
 * [Como incluir uma imagem svg em seu texto](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Como-incluir-uma-imagem-svg-em-seu-texto)
 * [Use o pacote hyperref](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Use-o-pacote-hyperref)
 * [Use o natbib](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Use-o-natbib) e tenha comandos para formatos diferentes de citação, citar o autor, citar o título e configurações várias.
-* use um ~ antes entre a palavra anterior e o \cite para garantir o espaço exato (via Leandro Euriques)
+* use um ~ entre a palavra anterior e o \cite para garantir o espaço exato (via Leandro Euriques), como em 
+
+    "bla bla"~\cite{joao:livro}
 
 
