@@ -5,6 +5,6 @@
 * [Use o natbib](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Use-o-natbib) e tenha comandos para formatos diferentes de citação, citar o autor, citar o título e configurações várias.
 * use um ~ entre a palavra anterior e o \cite para garantir o espaço exato (via Leandro Euriques), como em 
 
-    "bla bla"~\cite{joao:livro}
+     "bla bla"~\cite{joao:livro}
 
 
