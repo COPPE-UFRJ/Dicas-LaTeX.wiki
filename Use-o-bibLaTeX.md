@@ -13,3 +13,6 @@ Minha configuração atual é:
     \DefineBibliographyStrings{portuguese}{%
       urlseen={Disponível em}}
 
+## Configurações
+* No Overleaf as dicas estão aqui: https://www.overleaf.com/learn/latex/Bibliography_management_in_LaTeX
+* No TeXStudio: Configurar em Options->Build->Default Bibliography Tool em Biber
