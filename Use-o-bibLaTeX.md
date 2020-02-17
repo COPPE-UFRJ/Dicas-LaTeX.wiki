@@ -1,4 +1,4 @@
-Muito melhor que usar \cite é usar o pacote biblatex com natbib que inclui os comandos:
+Muito melhor que usar \cite é usar o pacote bibLaTeX com que inclui os comandos:
 * \citet - citação no texto , como em José (1992)
 * \citep - citação em parágrafo, como em (José, 1992)
 * \citeauthor e \citetext, que mostram só esses campos
