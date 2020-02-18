@@ -4,8 +4,8 @@
 * [Use o pacote hyperref](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Use-o-pacote-hyperref)
 * [Use o bibLaTeX](https://github.com/COPPE-UFRJ/Dicas-LaTeX/wiki/Use-o-bibLaTeX) e tenha comandos para formatos diferentes de citação, citar o autor, citar o título e configurações várias.
 * use um ~ entre a palavra anterior e o \cite para garantir o espaço exato (via Leandro Euriques), como em 
-
-`"bla bla"~\cite{joao:livro}`
+ `"bla bla"~\cite{joao:livro}`
+* Não use aspas duplas simples, use ``texto'', configure o editor para trocar automaticamente ou use comandos como \enquote (do pacote csquotes)
 
 
 
