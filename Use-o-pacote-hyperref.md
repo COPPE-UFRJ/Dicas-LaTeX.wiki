@@ -7,8 +7,8 @@ Não precisa aplicar nenhum comando adicional para ele funcionar, deve-se soment
 # Mais de Eduardo Mangeli:
 
 * O hyperref é ótimo, sempre uso. Mas ele decora os links que cria e precisei mudar pra mandar pro congresso usando a opção **hidelinks**. Fica assim
-``
-\usepackage[hidelinks]{hyperref}
+`\usepackage[hidelinks]{hyperref}`
+
 
 * Pode mudar as cores, 
 
